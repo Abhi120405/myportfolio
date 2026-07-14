@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PURNA ABHILASH | Portfolio</title>
+
+    <!-- Fonts & Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- AOS CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-theme="dark">
+
+    <!-- Theme Toggle Button -->
+    <button class="theme-toggle" id="themeToggle">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="container nav-container">
+            <div class="nav-links">
+                <a href="#home" class="nav-link"><i class="fas fa-home"></i> Home</a>
+                <a href="#about" class="nav-link"><i class="fas fa-user-alt"></i> About</a>
+                <a href="#skills" class="nav-link"><i class="fas fa-laptop-code"></i> Skills</a>
+                <a href="#projects" class="nav-link"><i class="fas fa-project-diagram"></i> Projects</a>
+                <a href="#interests" class="nav-link"><i class="fas fa-info"></i> Interest</a>
+                <a href="#education" class="nav-link"><i class="fas fa-graduation-cap"></i> Education</a>
+                <a href="#contact" class="nav-link"><i class="fas fa-envelope"></i> Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Animated Background -->
+    <div id="particles-js"></div>
+    
+    <!----------- Content -------------->
+    <main>
+        <!------- Hero Section --------->
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero-content" data-aos="fade-in">
+                    <h4>Hello, I'm</h4>
+                    <h1 class="hero-name">GUDDETI PURNA ABHILASH</h1>
+                    <p class="subtitle aos-init aos-animate" data-aos="fade-up">
+                        <span class="typewriter">AI & Data Science Engineer | Web Developer | Data Analysis</span>
+                    </p>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/guddeti-purna-abhilash-00572b304/"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/Abhi120405/"><i class="fab fa-github"></i></a>
+                        <a href="https://www.facebook.com/share/1ZA7zf8Ne4/"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.instagram.com/call_me_abhi_1245/"><i class="fab fa-instagram"></i></a>
+                    </div>
+                    <div class="cta-buttons">
+                        <a href="Resume.pdf" class="btn primary-btn" download><i class="fas fa-download"></i> Download Resume</a>
+                        <a href="#contact" class="btn secondary-btn"><i class="fas fa-paper-plane"></i> Contact Me</a>
+                    </div>
+                    <div class="scroll-indicator">
+                        <div class="mouse"></div>
+                        <p>Scroll to explore</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section (updated with resume content) -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-content" data-aos="fade-up">
+                    <div class="image-wrapper">
+                        <!-- Profile image placeholder - replace with actual image -->
+                        <img src="Profile.jpeg" alt="Purna Abhilash Guddeti" class="me-image">
+                    </div>
+                    <div class="text-content">
+                        <p>I'm a <strong>Bachelor of Technology undergraduate in CSE - Artificial Intelligence & Data Science</strong> from JNTU-Kakinada. Driven and aspiring <strong>Full Stack Developer</strong> with hands-on internship experience in Front-End Web Development, Java Full Stack, AI-ML, and Cloud Engineering.</p>
+                        <p>My technical toolkit includes <strong>Python, C, JavaScript, HTML5/CSS3, Bootstrap, NumPy, Pandas, and Google Cloud Platform</strong>. I've earned top grades (Outstanding) in Java Full Stack and Cloud virtual internships, and an Excellent grade in AI-ML through AICTE and Google for Developers programs.</p>
+                        <p>I'm eager to collaborate on projects that push the boundaries of <strong>Python, Full Stack, and AI & ML</strong>, transforming innovative ideas into real-world, scalable applications.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section (updated with resume specifics) -->
+        <section id="skills" class="section">
+            <div class="container">
+                <h2 class="section-title">Technical Skills</h2>
+                <div class="skills-container">
+                    <div class="skill-category" data-aos="fade-up">
+                        <h3><i class="fas fa-code"></i> Languages & Core</h3>
+                        <div class="skill-grid">
+                            <div class="skill-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" class="skill-icon" alt="Python">
+                                <h4>Python</h4>
+                                <div class="skill-level" data-level="90"></div>
+                            </div>
+                            <div class="skill-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" class="skill-icon" alt="Java">
+                                <h4>Java</h4>
+                                <div class="skill-level" data-level="80"></div>
+                            </div>
+                            <div class="skill-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" class="skill-icon" alt="C">
+                                <h4>C</h4>
+                                <div class="skill-level" data-level="85"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-category" data-aos="fade-up" data-aos-delay="100">
+                        <h3><i class="fas fa-laptop-code"></i> Front-End & Full Stack</h3>
+                        <div class="skill-grid">
+                            <div class="skill-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" class="skill-icon" alt="HTML5">
+                                <h4>HTML5</h4>
+                                <div class="skill-level" data-level="90"></div>
+                            </div>
+                            <div class="skill-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" class="skill-icon" alt="CSS3">
+                                <h4>CSS3</h4>
+                                <div class="skill-level" data-level="90"></div>
+                            </div>
+                            <div class="skill-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" class="skill-icon" alt="JavaScript">
+                                <h4>JavaScript</h4>
+                                <div class="skill-level" data-level="85"></div>
+                            </div>
+                            <div class="skill-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" class="skill-icon" alt="Bootstrap">
+                                <h4>Bootstrap</h4>
+                                <div class="skill-level" data-level="80"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-category" data-aos="fade-up" data-aos-delay="200">
+                        <h3><i class="fas fa-brain"></i> AI/ML & Cloud</h3>
+                        <div class="skill-grid">
+                            <div class="skill-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" class="skill-icon" alt="NumPy">
+                                <h4>NumPy</h4>
+                                <div class="skill-level" data-level="80"></div>
+                            </div>
+                            <div class="skill-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" class="skill-icon" alt="Pandas">
+                                <h4>Pandas</h4>
+                                <div class="skill-level" data-level="80"></div>
+                            </div>
+                            <div class="skill-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" class="skill-icon" alt="GCP">
+                                <h4>GCP</h4>
+                                <div class="skill-level" data-level="75"></div>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fas fa-robot skill-icon" style="font-size: 3rem; color: var(--primary);"></i>
+                                <h4>ML Fundamentals</h4>
+                                <div class="skill-level" data-level="80"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section (updated with resume projects) -->
+        <section id="projects" class="section">
+            <div class="container">
+                <h2 class="section-title">My Projects</h2>            
+                <div class="project-grid">
+                    <div class="project-card" data-aos="fade-up">
+                        <div class="project-icon">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <h3>Restaurant Website</h3>
+                        <p>Built a fully responsive, multi-page restaurant website featuring dynamic menu, image gallery, and customer inquiry form. Implemented mobile-first design with CSS Flexbox and media queries. (TechYuva Internship Capstone 2025).</p>
+                        <div class="project-tech">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                            <span>Flexbox</span>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="project-icon">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <h3>Personal Portfolio Website</h3>
+                        <p>Designed and deployed a personal portfolio to showcase academic credentials, internship experience, and project work. Implemented accessible, semantic HTML with optimized asset loading. (2025).</p>
+                        <div class="project-tech">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="project-icon">
+                            <i class="fas fa-water"></i>
+                        </div>
+                        <h3>Water Pollution Awareness – CSP</h3>
+                        <p>Conducted structured field surveys across local water sources, collected data on contamination levels, and compiled findings into a structured report. Raised awareness among 50+ community members.</p>
+                        <div class="project-tech">
+                            <span>Data Analysis</span>
+                            <span>Field Survey</span>
+                            <span>Documentation</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interests Section (updated with resume flavor) -->
+        <section id="interests" class="section">
+            <div class="container">
+                <h2 class="section-title">Areas of Interest</h2>
+                <div class="interests-grid">
+                    <div class="interest-card" data-aos="fade-up">
+                        <div class="interest-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3>Artificial Intelligence & ML</h3>
+                        <p>Exploring supervised/unsupervised learning, model evaluation, and data preprocessing. Grade E (Excellent) in AI-ML Virtual Internship supported by Google for Developers.</p>
+                        <div class="interest-tech">
+                            <span>NumPy</span>
+                            <span>Pandas</span>
+                            <span>ML Fundamentals</span>
+                        </div>
+                    </div>
+                    
+                    <div class="interest-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="interest-icon">
+                            <i class="fas fa-cloud"></i>
+                        </div>
+                        <h3>Cloud Engineering</h3>
+                        <p>Google Cloud Platform fundamentals, cloud infrastructure, compute and storage services. Grade O (Outstanding) in AICTE + Google Cloud Virtual Internship.</p>
+                        <div class="interest-tech">
+                            <span>GCP</span>
+                            <span>Cloud Architecture</span>
+                            <span>Deployment</span>
+                        </div>
+                    </div>
+                    
+                    <div class="interest-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="interest-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <h3>Full Stack Development</h3>
+                        <p>Passionate about building scalable applications. Grade O (Outstanding) in Java Full Stack Virtual Internship covering backend, RESTful APIs, and frontend integration.</p>
+                        <div class="interest-tech">
+                            <span>Java</span>
+                            <span>REST APIs</span>
+                            <span>Frontend</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education & Experience Section (updated with resume data) -->
+        <section id="education" class="section">
+            <div class="container">
+                <h2 class="section-title">Education & Internships</h2>
+                <div class="timeline">
+                    <!-- Education -->
+                    <div class="timeline-item left" data-aos="fade-right">
+                        <div class="timeline-content">
+                            <h3>BTech CSE - AI & DS</h3>
+                            <span class="timeline-date">Eluru College of Engineering and Technology | JNTU-Kakinada</span>
+                            <span class="timeline-date">2023 - 2027</span>
+                            <span class="timeline-grade">CGPA: 7.5/10</span>
+                            <ul class="timeline-details">
+                                <li>Specialization in CSE - Artificial Intelligence and Data Science</li>
+                                <li>Coursework: Machine Learning, Data Structures, Python</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item left" data-aos="fade-right">
+                        <div class="timeline-content">
+                            <h3>Intermediate (MPC)</h3>
+                            <span class="timeline-date">Sri Venkateswara Junior College</span>
+                            <span class="timeline-date">2020 - 2023</span>
+                            <span class="timeline-grade">Percentage: 49.5%</span>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item left" data-aos="fade-right">
+                        <div class="timeline-content">
+                            <h3>SSC (10th Grade)</h3>
+                            <span class="timeline-date">Zilla Parishad High School</span>
+                            <span class="timeline-date">2019 - 2020</span>
+                            <span class="timeline-grade">Percentage: 92%</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Internships -->
+                    <div class="timeline-item right" data-aos="fade-left">
+                        <div class="timeline-content">
+                            <h3>Front-End Web Development Intern</h3>
+                            <span class="timeline-date">TechYuva Computers</span>
+                            <span class="timeline-date">Jan 2025 - Apr 2025</span>
+                            <span class="timeline-grade">Certificate with 85%</span>
+                            <ul class="timeline-details">
+                                <li>Designed and developed Restaurant Website (capstone project)</li>
+                                <li>Implemented responsive layouts with HTML5, CSS3, JavaScript</li>
+                            </ul>
+                            <div class="timeline-tech">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item right" data-aos="fade-left">
+                        <div class="timeline-content">
+                            <h3>Java Full Stack Developer Intern</h3>
+                            <span class="timeline-date">EduSkills / AICTE</span>
+                            <span class="timeline-date">Oct 2025 - Dec 2025</span>
+                            <span class="timeline-grade">Grade O (Outstanding 90-100%)</span>
+                            <ul class="timeline-details">
+                                <li>Completed modules on Java backend, RESTful APIs, frontend integration</li>
+                            </ul>
+                            <div class="timeline-tech">
+                                <span>Java</span>
+                                <span>REST APIs</span>
+                                <span>Full Stack</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item right" data-aos="fade-left">
+                        <div class="timeline-content">
+                            <h3>AI-ML Virtual Intern</h3>
+                            <span class="timeline-date">EduSkills / Google</span>
+                            <span class="timeline-date">Jul 2025 - Sep 2025</span>
+                            <span class="timeline-grade">Grade E (Excellent 80-89%)</span>
+                            <ul class="timeline-details">
+                                <li>Core AI-ML concepts: supervised/unsupervised learning, data preprocessing</li>
+                            </ul>
+                            <div class="timeline-tech">
+                                <span>Python</span>
+                                <span>ML Fundamentals</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item right" data-aos="fade-left">
+                        <div class="timeline-content">
+                            <h3>Cloud Engineering Intern</h3>
+                            <span class="timeline-date">EduSkills / Google Cloud</span>
+                            <span class="timeline-date">Apr 2025 - Jun 2025</span>
+                            <span class="timeline-grade">Grade O (Outstanding)</span>
+                            <ul class="timeline-details">
+                                <li>Google Cloud Platform: infrastructure, compute, storage fundamentals</li>
+                            </ul>
+                            <div class="timeline-tech">
+                                <span>GCP</span>
+                                <span>Cloud Basics</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="contact-container">
+                    <div class="contact-info">
+                        <div class="contact-card" data-aos="fade-up">
+                            <i class="fas fa-envelope"></i>
+                            <h3>Email</h3>
+                            <p>purnaabhilashguddeti@gmail.com</p>
+                        </div>
+                        
+                        <div class="contact-card" data-aos="fade-up" data-aos-delay="100">
+                            <i class="fas fa-phone"></i>
+                            <h3>Phone</h3>
+                            <p>+91 7670806837</p>
+                        </div>
+
+                        <div class="contact-card" data-aos="fade-up" data-aos-delay="200">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <h3>Location</h3>
+                            <p>Kamavarapukota, Andhra Pradesh, India</p>
+                        </div>
+                        
+                        <div class="contact-social" data-aos="fade-up" data-aos-delay="300">
+                            <a href="https://www.linkedin.com/in/guddeti-purna-abhilash-00572b304/"><i class="fab fa-linkedin"></i></a>
+                            <a href="https://github.com/Abhi120405/"><i class="fab fa-github"></i></a>
+                            <a href="https://www.facebook.com/share/1ZA7zf8Ne4/"><i class="fab fa-facebook"></i></a>
+                            <a href="https://www.instagram.com/call_me_abhi_1245/"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                    <div class="contact-form" data-aos="fade-up" data-aos-delay="400">
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Your Email</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Your Message</label>
+                                <textarea id="message" name="message" required></textarea>
+                            </div>
+                            <button type="submit" class="submit-btn">Send Message <i class="fas fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; <span id="year">2025</span> Guddeti Purna Abhilash. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <a href="#" class="scroll-top" id="scrollTop"><i class="fas fa-arrow-up"></i></a>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
